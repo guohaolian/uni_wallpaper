@@ -32,9 +32,18 @@ import { ref } from "vue";
 import {onLoad} from "@dcloudio/uni-app"
 
 const detail = ref({})
-let noticeId
+let noticeId,noticeName
 onLoad((e)=>{
 	noticeId = e.id
+	noticeName=e.name
+	
+	if(noticeName){
+		console.log(noticeName)
+		uni.setNavigationBarTitle({
+		title:noticeName
+	})
+	}
+	
 	getNoticeDetail();
 })
 

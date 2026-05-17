@@ -64,7 +64,7 @@
 			<view class="list">
 				<view class="row">
 					<!-- navigator组件在H5端渲染成a标签，是行内元素，所以flex无效 -->
-					<navigator  url="/pages/notice/detail?id=653507c6466d417a3718e94b"></navigator>
+					<navigator  url="/pages/notice/detail?id=653507c6466d417a3718e94b&name=订阅更新"></navigator>
 					<view class="left">
 						<uni-icons type="notification-filled" size="20"></uni-icons>
 						<view class="text">订阅更新</view>
@@ -76,7 +76,7 @@
 				</view>
 				
 				<view  class="row">
-					<navigator url="/pages/notice/detail?id=6536358ce0ec19c8d67fbe82"></navigator>
+					<navigator url="/pages/notice/detail?id=6536358ce0ec19c8d67fbe82&name=常见问题"></navigator>
 					<view class="left">
 						<uni-icons type="flag-filled" size="20"></uni-icons>
 						<view class="text">常见问题</view>
